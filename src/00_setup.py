@@ -1,3 +1,10 @@
+# Databricks notebook source
+# MAGIC %md
+# MAGIC # RetailPulse - 00 Setup
+# MAGIC Creates the schema, the landing volume and two small reference tables.
+
+# COMMAND ----------
+
 CATALOG = "workspace"
 SCHEMA = "retail_pulse"
 

@@ -1,3 +1,9 @@
+# Databricks notebook source
+# MAGIC %md
+# MAGIC # RetailPulse - 02 Validation
+# MAGIC Business checks that run after every pipeline update. The notebook fails if a check fails.
+
+# COMMAND ----------
 
 from datetime import datetime, timezone
 from pyspark.sql import functions as F

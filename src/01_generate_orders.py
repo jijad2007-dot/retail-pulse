@@ -1,4 +1,9 @@
+# Databricks notebook source
+# MAGIC %md
+# MAGIC # RetailPulse - 01 Live order generator
+# MAGIC Writes one JSON file of new orders every few seconds, like a Kafka topic dropping events.
 
+# COMMAND ----------
 dbutils.widgets.text("batches", "12", "Number of files to write")
 dbutils.widgets.text("events_per_batch", "25", "Orders per file")
 dbutils.widgets.text("sleep_seconds", "10", "Seconds between files")
